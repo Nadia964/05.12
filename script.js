@@ -27,16 +27,16 @@ const wordsToRegister = (phrase) => {
   let formatted = '';
   for (let index = 0; index < phrase.length; index++) {
     if (index % 2 === 0) {
-      formatted += phrase[index].toUpperCase();
-    } else {
       formatted += phrase[index].toLowerCase();
-    }
-  }
+    } else {
+      formatted += phrase[index].toUpperCase();
+  }}
   return formatted;
-};
+}
 
 console.log(wordsToRegister('hello'));
 console.log(wordsToRegister('test test'));
+
 
 // Задание 4
 
